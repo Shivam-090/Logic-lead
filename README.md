@@ -1,16 +1,79 @@
-# React + Vite
+# FASTag Recharge Website — LogicLead Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview  
+This project is part of a frontend development task designed to test **UI/UX design**, **responsiveness**, and **implementation skills**.  
+The goal was to design and develop a **FASTag Recharge Website** inspired by [LogicLead.in](https://logiclead.in), allowing users to easily log in, manage vehicles, and recharge their FASTag accounts.  
 
-Currently, two official plugins are available:
+After completion, this website can also be **converted into a mobile app** using **PWA or WebView** methods.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Objective  
+- Develop a clean, responsive UI for a FASTag recharge platform.  
+- Implement reusable components using React.js and Tailwind CSS.  
+- Include user login and recharge flow similar to Paytm-style apps.  
+- Prepare the project structure for easy app conversion.  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack  
+- **Frontend:** React.js  
+- **Styling:** Tailwind CSS  
+- **Routing:** React Router DOM  
+- **Icons:** Lucide React  
+- **Deployment:** GitHub Pages  
+
+---
+
+## Features  
+- Responsive landing page with modern, Paytm-inspired design  
+- Clean navigation bar with scroll-based section links  
+- Dynamic sections: Hero, Banks, About, Features, FAQ, and Footer  
+- Login page for *Wallet*, *User*, and *Recharge Now* actions  
+- Smooth animations and hover effects for engaging UX  
+- Mobile-first layout for PWA or WebView app conversion  
+
+---
+
+
+## Setup Instructions
+
+### 1 Clone the repository
+```bash
+git clone https://github.com/<your-username>/fastag-recharge-website.git
+```
+
+### 2 Navigate into the project folder
+```bash
+cd fastag-recharge-website
+```
+
+### 3 Install dependencies
+```bash
+npm install
+```
+
+### 4 Run the development server
+```bash
+npm run dev
+```
+
+### 5 Open in browser  
+Visit → `http://localhost:5173/` (or the link shown in terminal)
+
+---
+
+## Deployment  
+Vercel : 
+
+---
+
+## Future Enhancements  
+- Add backend (Node.js + MongoDB) for login and recharge data persistence  
+- Integrate real-time FASTag APIs for live recharge and balance updates  
+- Include transaction history and user wallet management  
+- Convert into PWA for mobile app use  
+
+---
+
