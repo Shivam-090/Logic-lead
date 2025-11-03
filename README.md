@@ -65,7 +65,7 @@ Visit → `http://localhost:5173/` (or the link shown in terminal)
 ---
 
 ## Deployment  
-Vercel : 
+Vercel : https://logic-lead-sand.vercel.app/
 
 ---
 
